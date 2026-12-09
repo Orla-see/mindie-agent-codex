@@ -8,7 +8,8 @@ version = "0.1.40"
 description = "Codex adapter for MindIE Agent"
 requires-python = ">=3.11"
 dependencies = [
-  "mindie-harness>=0.1.8",
+  "mindie-harness>=0.1.9",
+  "mindie-rsi-specdec>=0.1.0",
   "mindie-knowledge",
   "remote-dev",
   "mindie-diagnostics",
@@ -26,7 +27,8 @@ seed = "assets/mindie-harness-seed.pyz"
 seed_lock = "assets/seed-lock.json"
 
 [tool.uv.sources]
-mindie-harness = { git = "https://github.com/mindie-agent/harness", rev = "99962f4138f1402024a6d7b4b2596baaa36a4b00" }
+mindie-harness = { git = "https://github.com/mindie-agent/harness", rev = "cea5104990722761ea70f32b9368fd17b39beee9" }
+mindie-rsi-specdec = { git = "https://github.com/Orla-see/mindie-rsi-specdec", rev = "0e9b2395494b8f0afd7812799de5668118ea2e5f" }
 mindie-knowledge = { git = "https://github.com/mindie-agent/knowledge", rev = "9befde292ea0e6c79e9e5f475c266cbcf845d59a" }
 remote-dev = { git = "https://github.com/mindie-agent/remote-dev", rev = "784fc2ca1db172f683889a6d47543c37141b3278" }
 mindie-diagnostics = { git = "https://github.com/mindie-agent/diagnostics", rev = "7464cbb4381e9dc996871d192eb3f05f61dfdb28" }
@@ -39,7 +41,8 @@ npu-top = { git = "https://github.com/mindie-agent/npu-top", rev = "72654fe6047d
 [tool.uv]
 # The reviewed plugin selection also replaces older transitive component pins.
 override-dependencies = [
-  "mindie-harness @ git+https://github.com/mindie-agent/harness@99962f4138f1402024a6d7b4b2596baaa36a4b00",
+  "mindie-harness @ git+https://github.com/mindie-agent/harness@cea5104990722761ea70f32b9368fd17b39beee9",
+  "mindie-rsi-specdec @ git+https://github.com/Orla-see/mindie-rsi-specdec@0e9b2395494b8f0afd7812799de5668118ea2e5f",
   "mindie-knowledge @ git+https://github.com/mindie-agent/knowledge@9befde292ea0e6c79e9e5f475c266cbcf845d59a",
   "remote-dev @ git+https://github.com/mindie-agent/remote-dev@784fc2ca1db172f683889a6d47543c37141b3278",
   "mindie-diagnostics @ git+https://github.com/mindie-agent/diagnostics@7464cbb4381e9dc996871d192eb3f05f61dfdb28",
